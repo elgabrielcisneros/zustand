@@ -1,21 +1,15 @@
+import { StyleSheet, View } from "react-native";
 import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
 import "./global.css";
+import Circle from "./components/common/Circle";
+import Timer from "./components/common/Timer";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View className="bg-[#464899] flex-1 items-center justify-center">
+      <StatusBar style="light" />
+      <Circle />
+      <Timer />
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
